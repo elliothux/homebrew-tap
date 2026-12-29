@@ -1,24 +1,24 @@
 class Wasmoffice < Formula
   desc "Standalone CLI for inspecting, converting, editing, and rendering Office and PDF documents"
   homepage "https://wasmoffice.dev"
-  version "0.0.5"
+  version "0.0.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.5/wasmoffice-cli-darwin-arm64.tar.gz"
-      sha256 "6b0899e80c305456dc61ba01d92e910d8532d2b3be730a0e32172565a46b6c9b"
+      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.6/wasmoffice-cli-darwin-arm64.tar.gz"
+      sha256 "dcd9a7cb2749b8b7831884dd1a4daa5605c7a826bb575a894745b4e795c5d585"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.5/wasmoffice-cli-linux-arm64.tar.gz"
-      sha256 "e03f764ffeda7ec96ea6bcbfa274e49c88394e6a5d966f8cd1267c62d5acf237"
+      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.6/wasmoffice-cli-linux-arm64.tar.gz"
+      sha256 "f3c2303a5c0d973ac9a4a7af97bdd0936c4226010883f1ca46f2f4684d58cc96"
     end
     on_intel do
-      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.5/wasmoffice-cli-linux-x64.tar.gz"
-      sha256 "3a1f6a353eb28772560f1dcc769f316643be330adceb3a099fd1924ef063866f"
+      url "https://github.com/elliothux/wasmoffice/releases/download/v0.0.6/wasmoffice-cli-linux-x64.tar.gz"
+      sha256 "efc7ad7d54b42ef574a598e754076cf570221291dbe2a18744a6699d8c190b2c"
     end
   end
 
